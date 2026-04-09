@@ -157,7 +157,7 @@ let unmetCount = unmetGoals.length;
     
     
 // create a string that explains the number of unfunded games using the ternary operator
-const displayStrUnmet = `A total of ${sumRaised.toLocaleString('en-US')} has been raised for ${sumGames} games. Currently, ${(unmetCount > 1) ? unmetCount + " games" : unmetCount +"game"} remains unfunded. We need your help to fund ${(unmetCount > 1) ? "these" : "this"} amazing ${(unmetCount > 1) ? "games" : "game"}!`;
+const displayStrUnmet = `A total of $${sumRaised.toLocaleString('en-US')} has been raised for ${sumGames} games. Currently, ${(unmetCount > 1) ? unmetCount + " games" : unmetCount +"game"} ${(unmetCount > 1) ? "remain" : "remains"} unfunded. We need your help to fund ${(unmetCount > 1) ? "these" : "this"} amazing ${(unmetCount > 1) ? "games" : "game"}!`;
 
 // create a new DOM element containing the template string and append it to the description container
 const stringContainer = document.createElement('div');
